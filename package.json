@@ -4,7 +4,7 @@
   "description": "Repository for our engineering blogpost",
   "license": "MIT",
   "devDependencies": {
-    "serverless": "^2.28.7",
+    "serverless": "^4.40.0",
     "serverless-prune-plugin": "^1.4.1",
     "serverless-pseudo-parameters": "^2.4.0"
   }
